@@ -37,3 +37,15 @@ It also includes a built-in **AI Chatbot** that assists users by answering basic
 - **Tools:** IntelliJ IDEA , Scene Builder  
 - **Libraries:** JavaFX Controls, FXML, Custom Components  
 
+---
+
+## ⚙️ How to Run  
+
+1. Open in **IntelliJ IDEA** 
+2. Configure **JavaFX SDK**  
+3. Build with **Maven**  
+4. Run `Main.java` to launch EMS  
+
+---
+
+### 🪄 *A modern JavaFX system for managing clubs, events, and student activities.*
